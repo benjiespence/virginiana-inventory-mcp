@@ -1,0 +1,19 @@
+[project]
+name = "inventory-mcp"
+version = "0.1.0"
+description = "MCP server that lets an AI assistant answer inventory questions from a Google Sheet"
+authors = [
+    { name = "John (Benjie) Spence", email = "370858214+benjiespence@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.29.0",
+    "mcp[cli]>=2.3.0",
+]
+
+[project.scripts]
+inventory-mcp = "inventory_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
