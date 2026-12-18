@@ -31,8 +31,8 @@ The AI decides when to call each tool from its name, its parameters, and its doc
 Requires [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/benjiespence/inventory-mcp.git
-cd inventory-mcp
+git clone https://github.com/benjiespence/virginiana-inventory-mcp.git
+cd virginiana-inventory-mcp
 uv sync
 ```
 
